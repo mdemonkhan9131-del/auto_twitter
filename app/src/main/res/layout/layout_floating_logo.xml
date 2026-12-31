@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:id="@+id/ivFloatingLogo"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:src="@android:drawable/sym_def_app_icon"
+        android:background="@android:drawable/dialog_holo_light_frame"
+        android:padding="6dp"
+        android:contentDescription="Floating Logo" />
+
+    <Button
+        android:id="@+id/btnFloatingFirefox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Firefox Browser"
+        android:visibility="gone"
+        android:layout_marginStart="8dp" />
+
+</LinearLayout>
